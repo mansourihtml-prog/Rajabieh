@@ -1,0 +1,1806 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قرق‌گاه نور | راهنمای معنوی ایام البیض و ماه رجب</title>
+
+  <!-- بارگذاری فونت‌های فارسی و عربی اصیل -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- بارگذاری Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- پیکربندی پالت رنگی معنوی، لطیف و آرامش‌بخش -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Vazirmatn', 'sans-serif'],
+            arabic: ['Amiri', 'serif'],
+          },
+          colors: {
+            cream: {
+              50: '#FFFDFB',
+              100: '#FFF8F2',
+              200: '#FCEEE3',
+            },
+            blossom: {
+              50: '#FDF2F5',
+              100: '#FCE4EC',
+              200: '#F8C6D6',
+              300: '#F09BB7',
+              400: '#DE6E93',
+              500: '#C44D75',
+              600: '#A3375C',
+              700: '#7D2644',
+            },
+            gold: {
+              100: '#FAF3E3',
+              200: '#F2E2BE',
+              300: '#E3C78B',
+              400: '#C9A057',
+              500: '#A87E36',
+            },
+            serene: {
+              50: '#F0F7F6',
+              100: '#DCECE9',
+              500: '#498A81',
+              600: '#356E66',
+            },
+            plum: {
+              800: '#3B2531',
+              900: '#281720',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+      background-color: #FFFDFB;
+      color: #281720;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 12% 12%, rgba(252, 228, 236, 0.6) 0%, transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(242, 226, 190, 0.5) 0%, transparent 40%),
+        radial-gradient(circle at 50% 88%, rgba(220, 236, 233, 0.5) 0%, transparent 50%);
+    }
+
+    /* نقش هندسی اسلامی ظریف در پس‌زمینه */
+    .islamic-pattern-bg {
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C9A057' stroke-width='0.6' stroke-opacity='0.15'%3E%3Cpath d='M40 0L48.5 31.5L80 40L48.5 48.5L40 80L31.5 48.5L0 40L31.5 31.5Z'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* کارت‌های شیشه‌ای لوکس */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(201, 160, 87, 0.28);
+      box-shadow: 0 12px 32px -10px rgba(163, 55, 92, 0.08);
+    }
+
+    /* استایل دفترچه خط‌کشی‌شده با مهار کامل متن داخل کادر */
+    .notebook-paper {
+      position: relative;
+      overflow: hidden;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+      background-color: #FFFEFC;
+      background-image:
+        repeating-linear-gradient(to bottom, transparent 0px, transparent 31px, rgba(73, 138, 129, 0.14) 32px);
+      border: 1px solid rgba(201, 160, 87, 0.35);
+      box-shadow: 0 14px 32px -12px rgba(40, 23, 32, 0.09);
+    }
+
+    .notebook-paper::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: 18px;
+      width: 2px;
+      background-color: rgba(222, 110, 147, 0.26);
+      pointer-events: none;
+    }
+
+    @media (min-width: 640px) {
+      .notebook-paper::before {
+        right: 24px;
+      }
+    }
+
+    /* هایلایت‌های ماژیکی لطیف برای جملات کلیدی */
+    .hl-pink {
+      background: linear-gradient(180deg, transparent 52%, rgba(248, 198, 214, 0.65) 52%);
+      padding: 0 3px;
+      border-radius: 3px;
+    }
+    .hl-lavender {
+      background: linear-gradient(180deg, transparent 52%, rgba(221, 214, 254, 0.72) 52%);
+      padding: 0 3px;
+      border-radius: 3px;
+    }
+    .hl-gold {
+      background: linear-gradient(180deg, transparent 52%, rgba(242, 226, 190, 0.82) 52%);
+      padding: 0 3px;
+      border-radius: 3px;
+    }
+    .underline-red-sketch {
+      text-decoration: underline;
+      text-decoration-color: #C44D75;
+      text-decoration-style: wavy;
+      text-underline-offset: 5px;
+    }
+
+    /* فونت متون عربی و ادعیه */
+    .arabic-verse {
+      font-family: 'Amiri', serif;
+      line-height: 2.35;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+
+    /* انیمیشن‌های نرم و معنوی */
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.7; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.04); }
+    }
+    .animate-pulse-glow {
+      animation: pulseGlow 4.5s ease-in-out infinite;
+    }
+
+    @keyframes viewEnter {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .view-enter {
+      animation: viewEnter 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* اسکرول‌بار ظریف */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFF8F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #E8B4C6;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C44D75;
+    }
+  </style>
+</head>
+<body class="islamic-pattern-bg min-h-screen flex flex-col selection:bg-blossom-200 selection:text-plum-900">
+
+  <!-- کانتینر اعلان‌های ظریف (جایگزین کامل alert) -->
+  <div id="toast-container" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center gap-2 pointer-events-none w-11/12 max-w-md"></div>
+
+  <!-- نوار بالای صفحه هنگام ورود به بخش‌ها (دکمه بازگشت به خانه و فهرست) -->
+  <div id="subpage-topbar" class="hidden sticky top-0 z-30 bg-cream-50/95 backdrop-blur-md border-b border-gold-200/80 px-4 py-3">
+    <div class="max-w-5xl mx-auto flex items-center justify-between gap-3">
+      <button onclick="goHome()" class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-blossom-500 hover:bg-blossom-600 text-white text-xs sm:text-sm font-bold shadow-sm transition active:scale-95">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+          <polyline points="9 22 9 12 15 12 15 22"/>
+        </svg>
+        <span>بازگشت به فهرست اصلی</span>
+      </button>
+
+      <div id="topbar-section-title" class="text-xs sm:text-sm font-extrabold text-plum-900 truncate">
+        بخش انتخابی
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- نمای ۰: صفحه خانه و فهرست اصلی (Home & Interactive Main Menu)        -->
+  <!-- ===================================================================== -->
+  <div id="view-home" class="view-enter flex-grow px-4 sm:px-6 lg:px-8 pt-6 pb-14">
+    <div class="max-w-5xl mx-auto space-y-8">
+
+      <!-- بنر هنری و معنوی ویژه ایام البیض و سفر معنوی و آموزشی -->
+      <header class="relative rounded-[2rem] overflow-hidden border border-gold-300/70 shadow-lg bg-gradient-to-br from-blossom-100/90 via-cream-100 to-serene-100/80 p-6 sm:p-9">
+        <!-- تصویرسازی هنری پس‌زمینه بنر (SVG اختصاصی محراب، ماه بدر و فانوس) -->
+        <svg class="absolute inset-0 w-full h-full object-cover pointer-events-none opacity-40" viewBox="0 0 800 360" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="bannerMoonGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(145 125) scale(130)">
+              <stop offset="0%" stop-color="#FFFDF7" stop-opacity="1"/>
+              <stop offset="55%" stop-color="#F2E2BE" stop-opacity="0.65"/>
+              <stop offset="100%" stop-color="#FCE4EC" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="145" cy="125" r="130" fill="url(#bannerMoonGlow)" class="animate-pulse-glow"/>
+          <circle cx="145" cy="125" r="44" fill="#FFFDF8" stroke="#E3C78B" stroke-width="1.8"/>
+          <path d="M35 360V170C35 95 95 52 145 28C195 52 255 95 255 170V360" stroke="#C9A057" stroke-width="2" fill="rgba(255,255,255,0.25)"/>
+          <path d="M52 360V175C52 108 102 70 145 48C188 70 238 108 238 175V360" stroke="#C44D75" stroke-width="1" stroke-dasharray="5 5"/>
+          <line x1="145" y1="28" x2="145" y2="62" stroke="#A87E36" stroke-width="1.5"/>
+          <path d="M137 62h16l4 10-4 14h-16l-4-14 4-10z" fill="#FAF3E3" stroke="#A87E36" stroke-width="1.4"/>
+          <circle cx="145" cy="75" r="3.5" fill="#DE6E93"/>
+          <path d="M320 65l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5 2.5-6z" fill="#C9A057"/>
+          <path d="M540 50l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5z" fill="#C44D75" opacity="0.7"/>
+          <path d="M690 95l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5 2.5-6z" fill="#498A81" opacity="0.7"/>
+          <path d="M0 330Q200 280 420 325T800 310V360H0Z" fill="#FCE4EC" opacity="0.65"/>
+        </svg>
+
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 space-y-4 text-center lg:text-right">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-blossom-200 text-blossom-600 text-xs font-bold shadow-xs">
+              <svg class="w-4 h-4 text-gold-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="7" fill="rgba(201,160,87,0.28)"/>
+                <path d="M18.5 4.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6.6-1.4z" fill="currentColor"/>
+              </svg>
+              <span>ویژه ایام البیض (۱۳ تا ۱۵ رجب) • همراه سفر معنوی و آموزشی</span>
+            </div>
+
+            <h1 class="text-2xl sm:text-4xl font-black text-plum-900 leading-snug">
+              قرق‌گاه نور در <span class="text-blossom-600">ایام البیض</span> و شب‌های روشن <span class="text-gold-500">ماه رجب</span>
+            </h1>
+
+            <p class="text-xs sm:text-sm text-plum-800/85 leading-relaxed">
+              هم‌سفرِ عزیز؛ این روزهای سپیدِ نیمه رجب، زیباترین فرصت برای هم‌قدم شدن علم، معنویت و آرامش دل است. از فهرست زیر هر بخش را انتخاب کن تا با هم وارد حریم آن شویم.
+            </p>
+
+            <!-- دعای معروف ماه رجب -->
+            <div class="bg-white/95 border border-gold-200 rounded-2xl p-3.5 flex flex-col sm:flex-row items-center justify-between gap-3">
+              <p class="arabic-verse text-base sm:text-lg font-bold text-plum-900 text-center sm:text-right">
+                «اللَّهُمَّ بَارِكْ لَنَا فِي رَجَبٍ وَ شَعْبَانَ، وَ بَلِّغْنَا شَهْرَ رَمَضَانَ»
+              </p>
+              <button onclick="copyText('اللَّهُمَّ بَارِكْ لَنَا فِي رَجَبٍ وَ شَعْبَانَ، وَ بَلِّغْنَا شَهْرَ رَمَضَانَ')" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blossom-50 hover:bg-blossom-100 text-blossom-600 text-xs font-bold transition">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span>کپی دعا</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- کارت منتخب نکات علما (هم جابجایی دستی و هم تغییر خودکار هنگام بازگشت از بخش‌ها) -->
+          <div class="lg:col-span-5">
+            <div class="bg-white/95 border border-gold-300 rounded-3xl p-5 shadow-md space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 text-xs font-extrabold text-serene-600">
+                  <svg class="w-4 h-4 text-gold-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z" fill="rgba(201,160,87,0.2)"/>
+                  </svg>
+                  <span>نکته منتخب از کلام علما</span>
+                </span>
+                <div class="flex items-center gap-1.5">
+                  <span id="home-spark-counter" class="text-[11px] font-bold text-plum-800/60">۱ از ۶</span>
+                  <button onclick="nextHomeSpark()" class="text-[11px] font-bold text-blossom-600 bg-blossom-50 hover:bg-blossom-100 px-2.5 py-1 rounded-lg transition">
+                    نکته بعدی
+                  </button>
+                </div>
+              </div>
+
+              <h3 id="home-spark-title" class="text-xs sm:text-sm font-black text-plum-900">
+                اینجا «قرق‌گاه» خداست؛ حواست به قدم‌هات باشه!
+              </h3>
+
+              <p id="home-spark-text" class="text-xs sm:text-sm text-plum-900/90 leading-relaxed min-h-[4.2rem]">
+                «این روزهایی که بهش رسیدیم، از جنس بقیه‌ی روزهای معمولی سال نیست؛ انگار وارد یه منطقه‌ی ویژه شدیم که آیت‌الله قاضی بهش می‌گفتن قرق‌گاه الهی! درست مثل وقتی که وارد حریم امن کعبه می‌شی و حواست به تک‌تک نگاه‌ها و حرف‌هات هست.»
+              </p>
+
+              <div id="home-spark-author" class="text-[11px] font-bold text-gold-500 border-t border-gold-100 pt-2">
+                — آیت‌الله سید علی قاضی (ره)
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- عنوان فهرست بخش‌ها -->
+      <div class="text-center space-y-1">
+        <h2 class="text-lg sm:text-xl font-extrabold text-plum-900">فهرست برنامه‌های معنوی سفر</h2>
+        <p class="text-xs text-plum-800/70">روی هر بخش بزنید تا وارد همان قسمت شوید</p>
+      </div>
+
+      <!-- گرید ۴ بخشی منظم (ایام البیض -> تسبیح و استغفار -> خلوت ۱۵ دقیقه‌ای -> مشارطه و مراقبه شبانه) -->
+      <nav aria-label="فهرست اصلی برنامه" class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+
+        <!-- بخش ۱ (اولویت اول): اعمال ویژه ایام البیض (۱۳، ۱۴ و ۱۵ رجب) -->
+        <button onclick="openSection('ayyam')" class="group glass-card rounded-3xl p-6 text-right hover:border-blossom-400 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between gap-4 relative overflow-hidden">
+          <!-- دایره تزئینی کاملاً پشت متن و با شفافیت ملایم -->
+          <div class="absolute -left-8 -bottom-8 w-24 h-24 rounded-full bg-gold-100/45 pointer-events-none z-0 group-hover:scale-110 transition-transform"></div>
+
+          <div class="relative z-10 flex items-start justify-between w-full">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blossom-100 to-gold-100 border border-gold-200 text-blossom-600 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform">
+              <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="16" cy="14" r="5.5" fill="rgba(201,160,87,0.28)"/>
+                <path d="M6 28V15c0-5.5 4.5-9.5 10-12 5.5 2.5 10 6.5 10 12v13"/>
+                <path d="M4 28h24"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-gold-100 text-gold-500 text-[11px] font-bold">اولویت اول • ۱۳ تا ۱۵ رجب</span>
+          </div>
+
+          <div class="relative z-10 w-full">
+            <h3 class="text-base sm:text-lg font-extrabold text-plum-900 group-hover:text-blossom-600 transition-colors">اعمال ویژه ایام البیض</h3>
+            <p class="text-xs text-plum-800/80 mt-1.5 leading-relaxed">
+              چک‌لیست اختصاصی روزهای ۱۳، ۱۴ و ۱۵ رجب، نماز شب‌های بیض، اعمال ام داوود و نکته «ورود از در ولایت»
+            </p>
+          </div>
+        </button>
+
+        <!-- بخش ۲: تسبیح‌شمار و استغفارهای رجبیه -->
+        <button onclick="openSection('tasbih')" class="group glass-card rounded-3xl p-6 text-right hover:border-blossom-400 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between gap-4 relative overflow-hidden">
+          <div class="absolute -left-8 -bottom-8 w-24 h-24 rounded-full bg-blossom-100/40 pointer-events-none z-0 group-hover:scale-110 transition-transform"></div>
+
+          <div class="relative z-10 flex items-start justify-between w-full">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-serene-50 to-blossom-50 border border-serene-100 text-serene-600 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform">
+              <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="16" cy="13" r="8.5" stroke-dasharray="3 3"/>
+                <path d="M16 21.5v5"/>
+                <path d="M13.5 27.5l2.5-2 2.5 2"/>
+                <circle cx="16" cy="4.5" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-serene-50 text-serene-600 text-[11px] font-bold">اذکار روزانه و ماهانه</span>
+          </div>
+
+          <div class="relative z-10 w-full">
+            <h3 class="text-base sm:text-lg font-extrabold text-plum-900 group-hover:text-blossom-600 transition-colors">تسبیح‌شمار و استغفارهای رجبیه</h3>
+            <p class="text-xs text-plum-800/80 mt-1.5 leading-relaxed">
+              انتخاب سریع ذکر از فهرست کشویی (استغفارهای رجبیه و تسبیحات مفاتیح الجنان) با شمارنده و آوای آرامش‌بخش
+            </p>
+          </div>
+        </button>
+
+        <!-- بخش ۳: خلوت‌گاه ۱۵ دقیقه‌ای و اعمال مشترک ماه رجب -->
+        <button onclick="openSection('khalvat')" class="group glass-card rounded-3xl p-6 text-right hover:border-blossom-400 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between gap-4 relative overflow-hidden">
+          <div class="absolute -left-8 -bottom-8 w-24 h-24 rounded-full bg-serene-100/45 pointer-events-none z-0 group-hover:scale-110 transition-transform"></div>
+
+          <div class="relative z-10 flex items-start justify-between w-full">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-serene-50 to-gold-100 border border-gold-200 text-serene-600 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform">
+              <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="7" y="4" width="18" height="24" rx="2.5"/>
+                <path d="M11 28V15a5 5 0 0 1 10 0v13"/>
+                <circle cx="16" cy="9.5" r="1.2" fill="currentColor"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-blossom-50 text-blossom-600 text-[11px] font-bold">نوای ملکوتی و مناجات</span>
+          </div>
+
+          <div class="relative z-10 w-full">
+            <h3 class="text-base sm:text-lg font-extrabold text-plum-900 group-hover:text-blossom-600 transition-colors">خلوت‌گاه ۱۵ دقیقه‌ای و اعمال مشترک</h3>
+            <p class="text-xs text-plum-800/80 mt-1.5 leading-relaxed">
+              تایمر خلوت با خدای خود به همراه آهنگ ملایم و ملکوتی، دعای «یا مَن أَرجوهُ» و دفترچه دل‌نوشته سفر
+            </p>
+          </div>
+        </button>
+
+        <!-- بخش ۴ (در انتهای فهرست برای پایان روز): مشارطه صبح، مراقبه و محاسبه شبانه -->
+        <button onclick="openSection('muraqabah')" class="group glass-card rounded-3xl p-6 text-right hover:border-blossom-400 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between gap-4 relative overflow-hidden">
+          <div class="absolute -left-8 -bottom-8 w-24 h-24 rounded-full bg-blossom-100/40 pointer-events-none z-0 group-hover:scale-110 transition-transform"></div>
+
+          <div class="relative z-10 flex items-start justify-between w-full">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blossom-50 to-cream-200 border border-blossom-200 text-blossom-600 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform">
+              <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 27s-9.5-6.2-9.5-13.2A5.8 5.8 0 0 1 16 9a5.8 5.8 0 0 1 9.5 4.8C25.5 20.8 16 27 16 27z" fill="rgba(248,198,214,0.35)"/>
+                <path d="M16 12v6M13 15h6"/>
+              </svg>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-gold-100 text-gold-500 text-[11px] font-bold">آغاز روز و پایان شب</span>
+          </div>
+
+          <div class="relative z-10 w-full">
+            <h3 class="text-base sm:text-lg font-extrabold text-plum-900 group-hover:text-blossom-600 transition-colors">مشارطه صبح، مراقبه و محاسبه شبانه</h3>
+            <p class="text-xs text-plum-800/80 mt-1.5 leading-relaxed">
+              ثبت تصمیم‌های خوب صبحگاهی و تیک زدن آن‌ها در پایان شب، آشنایی با ۵ منزل مراقبه و دستورالعمل نماز توبه
+            </p>
+          </div>
+        </button>
+
+      </nav>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- نمای ۱: بخش ویژه ایام البیض (۱۳، ۱۴ و ۱۵ رجب)                        -->
+  <!-- ===================================================================== -->
+  <section id="view-ayyam" class="sub-view hidden view-enter flex-grow px-4 sm:px-6 lg:px-8 pt-6 pb-14">
+    <div class="max-w-5xl mx-auto space-y-6">
+
+      <!-- بنر هنری اختصاصی ایام البیض با تصویرسازی پس‌زمینه بدر کامل -->
+      <div class="relative rounded-[2rem] overflow-hidden border border-gold-300 bg-gradient-to-l from-blossom-100/80 via-cream-100 to-gold-100/70 p-6 sm:p-8 shadow-md">
+        <svg class="absolute inset-0 w-full h-full object-cover pointer-events-none opacity-40" viewBox="0 0 700 220" preserveAspectRatio="xMidYMid slice" fill="none">
+          <circle cx="110" cy="75" r="24" fill="#FFFDF7" stroke="#E3C78B" stroke-width="1.5"/>
+          <circle cx="195" cy="60" r="30" fill="#FFFDF7" stroke="#E3C78B" stroke-width="1.8"/>
+          <circle cx="290" cy="75" r="24" fill="#FFFDF7" stroke="#E3C78B" stroke-width="1.5"/>
+          <path d="M195 15l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7z" fill="#C9A057"/>
+          <path d="M60 190Q195 130 330 190" stroke="#C44D75" stroke-width="1.2" stroke-dasharray="4 4"/>
+        </svg>
+
+        <div class="relative z-10 max-w-3xl space-y-2">
+          <span class="inline-block px-3 py-1 rounded-full bg-white/90 text-gold-500 text-xs font-extrabold border border-gold-200">
+            مستند به مفاتیح الجنان • سیزدهم، چهاردهم و پانزدهم رجب
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-plum-900">شب‌های روشن ایام البیض</h2>
+          <p class="text-xs sm:text-sm text-plum-800/85 leading-relaxed">
+            «ایام البیض» یعنی روزهای سپید؛ سه شبانه‌روزی که ماه در آسمان کامل است و دلِ انسان در میانه سفر و زندگی، با روزه، نمازهای شب‌های بیض و استغفار از تیرگی گناهان سپید و نورانی می‌شود.
+          </p>
+        </div>
+      </div>
+
+      <!-- یادداشت سلوکی مرتبط در ابتدای این بخش (باب الولایه) -->
+      <article class="notebook-paper rounded-3xl p-5 sm:p-7 pr-8 sm:pr-11">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span class="px-3 py-0.5 rounded-full bg-blossom-50 border border-blossom-200 text-blossom-600 text-[11px] font-bold">
+            نکته سلوکی آغازین این بخش • باب الولایه
+          </span>
+          <span class="text-[11px] font-bold text-serene-600">کتاب «ادب حضور؛ اسرار ماه رجب»</span>
+        </div>
+        <h3 class="text-lg sm:text-xl font-extrabold text-plum-900 mb-2">
+          از «درِ» خونه وارد شو، نه از دیوار!
+        </h3>
+        <div class="space-y-2 text-xs sm:text-sm text-plum-900/90 leading-7 text-justify">
+          <p>
+            این سه ماهِ پیشِ رو، سه تا حرم پشتِ سرِ هم هستن: <span class="hl-pink font-bold">ماه رجب حرمِ خصوصیِ امیرالمؤمنین (علیه‌السلام)</span>، ماه شعبان حرمِ پیامبر (صلی‌الله‌علیه‌وآله)، و ماه رمضان هم حرمِ خدا و سفره‌ی ضیافت عمومیه!
+          </p>
+          <p>
+            پیامبر (ص) فرمودن: <span class="hl-gold font-bold">«من شهرِ علم و حکمتَم و علی درِ اون شهره.»</span> خونه‌ی اهل‌بیت هم دیوار نداره که بشه ازش بالا رفت! پس تنها راهِ رسیدن به قله‌ی این مسیر، اینه که از همین دربِ <span class="underline-red-sketch font-bold text-blossom-600">ولایتِ امیرالمؤمنین (علیه‌السلام)</span> وارد شی و ظرفیت درک شب قدر را از همین روزهای خاص (به‌ویژه میلاد مولا در ۱۳ رجب) بسازی.
+          </p>
+        </div>
+      </article>
+
+      <!-- تب‌های انتخاب هر روز از ایام البیض -->
+      <div class="space-y-2">
+        <div class="text-xs font-bold text-plum-800/75 px-1">روز مورد نظر را انتخاب کنید تا اعمال و چک‌لیست اختصاصی همان روز نمایش داده شود:</div>
+        <div class="grid grid-cols-3 gap-3" id="ayyam-day-tabs">
+          <button onclick="selectAyyamDay(13)" data-day="13" class="ayyam-day-btn p-3.5 sm:p-4 rounded-2xl bg-blossom-500 text-white shadow-md transition text-center">
+            <div class="text-[11px] opacity-90">روز اول</div>
+            <div class="text-base sm:text-lg font-black">۱۳ رجب</div>
+            <div class="text-[11px] mt-0.5 opacity-95">ولادت امیرالمؤمنین (ع)</div>
+          </button>
+          <button onclick="selectAyyamDay(14)" data-day="14" class="ayyam-day-btn p-3.5 sm:p-4 rounded-2xl glass-card hover:bg-blossom-50 text-plum-900 transition text-center">
+            <div class="text-[11px] text-blossom-500">روز دوم</div>
+            <div class="text-base sm:text-lg font-black">۱۴ رجب</div>
+            <div class="text-[11px] text-plum-800/70 mt-0.5">روزه و خلوت سپید</div>
+          </button>
+          <button onclick="selectAyyamDay(15)" data-day="15" class="ayyam-day-btn p-3.5 sm:p-4 rounded-2xl glass-card hover:bg-blossom-50 text-plum-900 transition text-center">
+            <div class="text-[11px] text-gold-500">روز سوم</div>
+            <div class="text-base sm:text-lg font-black">۱۵ رجب</div>
+            <div class="text-[11px] text-plum-800/70 mt-0.5">نیمه رجب و ام داوود</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- محتوای پویا و چک‌لیست اختصاصی روز انتخاب‌شده (۱۳ یا ۱۴ یا ۱۵ رجب) -->
+      <div id="ayyam-dynamic-container" class="space-y-6"></div>
+
+      <div class="pt-4 text-center">
+        <button onclick="goHome()" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-white hover:bg-blossom-50 text-plum-900 border border-gold-300 text-xs sm:text-sm font-bold shadow-xs transition">
+          <span>بازگشت به فهرست اصلی</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- نمای ۲: تسبیح‌شمار و استغفارهای رجبیه (با فهرست کشویی انتخاب ذکر)    -->
+  <!-- ===================================================================== -->
+  <section id="view-tasbih" class="sub-view hidden view-enter flex-grow px-4 sm:px-6 lg:px-8 pt-6 pb-14">
+    <div class="max-w-4xl mx-auto space-y-6">
+
+      <!-- کارت تسبیح‌شمار تعاملی با فهرست کشویی در بالا -->
+      <div class="relative rounded-[2rem] overflow-hidden glass-card p-6 sm:p-8 space-y-6">
+        <!-- پس‌زمینه وکتور گل نیلوفر و دایره‌های اسلیمی پشت تسبیح -->
+        <svg class="absolute inset-0 w-full h-full object-cover pointer-events-none opacity-25" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" fill="none">
+          <circle cx="300" cy="230" r="165" stroke="#C9A057" stroke-width="1" stroke-dasharray="6 6"/>
+          <circle cx="300" cy="230" r="195" stroke="#DE6E93" stroke-width="0.8" stroke-dasharray="3 5"/>
+          <path d="M300 45C325 95 335 135 300 180C265 135 275 95 300 45Z" fill="#FCE4EC"/>
+          <path d="M300 415C325 365 335 325 300 280C265 325 275 365 300 415Z" fill="#FCE4EC"/>
+          <path d="M115 230C165 205 205 195 250 230C205 265 165 255 115 230Z" fill="#DCECE9"/>
+          <path d="M485 230C435 205 395 195 350 230C395 265 435 255 485 230Z" fill="#DCECE9"/>
+        </svg>
+
+        <div class="relative z-10 space-y-5">
+          <!-- هدر و دکمه آوای تسبیح -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-serene-50 text-serene-600 text-xs font-bold">مستند به مفاتیح الجنان و اقبال الاعمال</span>
+              <h2 class="text-xl sm:text-2xl font-black text-plum-900 mt-1.5">تسبیح‌شمار و استغفارهای رجبیه</h2>
+            </div>
+
+            <button onclick="toggleSound()" id="sound-toggle-btn" class="self-start sm:self-center inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-cream-100 border border-gold-200 text-plum-800 text-xs font-bold transition">
+              <svg id="sound-icon-on" class="w-4 h-4 text-serene-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+              </svg>
+              <svg id="sound-icon-off" class="hidden w-4 h-4 text-blossom-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <line x1="23" y1="9" x2="17" y2="15"/>
+                <line x1="17" y1="9" x2="23" y2="15"/>
+              </svg>
+              <span id="sound-label">آوای تسبیح روشن</span>
+            </button>
+          </div>
+
+          <!-- فهرست کشویی انتخاب ذکر در بالای تسبیح‌شمار -->
+          <div class="bg-cream-100/95 border border-gold-300 rounded-2xl p-4 space-y-2">
+            <label for="dhikr-dropdown" class="block text-xs font-extrabold text-plum-900">
+              انتخاب ذکر یا استغفار از فهرست کشویی:
+            </label>
+            <div class="relative">
+              <select id="dhikr-dropdown" onchange="selectDhikrPreset(parseInt(this.value, 10))" class="w-full appearance-none rounded-xl bg-white border border-blossom-300 px-4 py-3 pl-10 text-xs sm:text-sm font-bold text-plum-900 shadow-xs focus:outline-none focus:ring-2 focus:ring-blossom-400 cursor-pointer">
+                <!-- گزینه‌ها با جاوااسکریپت پر می‌شوند -->
+              </select>
+              <div class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-blossom-600">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- نمایش متن عربی و توضیح کامل ذکر انتخاب‌شده -->
+          <div class="text-center space-y-3">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blossom-50 border border-blossom-200 text-blossom-600 text-xs font-bold">
+              <span id="active-dhikr-badge">هر روز • صبح ۷۰ و شب ۷۰ مرتبه</span>
+            </div>
+
+            <div class="bg-white/95 border border-gold-200 rounded-2xl p-4 sm:p-5 shadow-xs space-y-2">
+              <p id="active-dhikr-arabic" class="arabic-verse text-xl sm:text-2xl font-bold text-plum-900">
+                أَسْتَغْفِرُ اللَّهَ وَ أَتُوبُ إِلَيْهِ
+              </p>
+              <p id="active-dhikr-meaning" class="text-xs sm:text-sm text-plum-800/85 leading-relaxed">
+                آمرزش می‌طلبم از خداوند و به سوی او بازمی‌گردم. (طبق مفاتیح الجنان، هر روز صبح ۷۰ بار و شب ۷۰ بار گفته شود و پس از آن دست‌ها را بلند کرده و بگویید: «اللَّهُمَّ اغْفِرْ لِي وَ تُبْ عَلَيَّ»)
+              </p>
+            </div>
+          </div>
+
+          <!-- دکمه دایره‌ای تسبیح با نوار پیشرفت SVG -->
+          <div class="relative w-52 h-52 sm:w-60 sm:h-60 mx-auto flex items-center justify-center">
+            <svg class="w-full h-full -rotate-90" viewBox="0 0 220 220">
+              <circle cx="110" cy="110" r="96" stroke="#F8C6D6" stroke-width="10" fill="none" opacity="0.45"/>
+              <circle id="tasbih-progress-circle" cx="110" cy="110" r="96" stroke="#C44D75" stroke-width="10" stroke-linecap="round" fill="none" stroke-dasharray="603.18" stroke-dashoffset="603.18" class="transition-all duration-300"/>
+            </svg>
+
+            <button onclick="incrementTasbih()" class="absolute inset-5 rounded-full bg-gradient-to-b from-white to-blossom-50 border-2 border-gold-300 shadow-xl flex flex-col items-center justify-center transition-transform duration-150 active:scale-95 hover:border-blossom-400 select-none">
+              <span class="text-xs font-bold text-blossom-500 mb-1">لمس برای ذکر</span>
+              <span id="tasbih-count" class="text-5xl sm:text-6xl font-black text-plum-900 tabular-nums">۰</span>
+              <span id="tasbih-target-text" class="text-xs font-bold text-gold-500 mt-2">هدف: ۷۰</span>
+            </button>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+            <button onclick="resetTasbih()" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white hover:bg-blossom-50 text-plum-800 border border-blossom-200 text-xs font-bold transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                <path d="M3 3v5h5"/>
+              </svg>
+              <span>شروع مجدد</span>
+            </button>
+
+            <div class="px-4 py-2.5 rounded-xl bg-serene-50 border border-serene-100 text-serene-600 text-xs font-bold">
+              مجموع کل ذکرهای ثبت‌شده شما: <span id="total-daily-dhikr">۰</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-2 text-center">
+        <button onclick="goHome()" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-white hover:bg-blossom-50 text-plum-900 border border-gold-300 text-xs sm:text-sm font-bold shadow-xs transition">
+          <span>بازگشت به فهرست اصلی</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- نمای ۳: خلوت‌گاه ۱۵ دقیقه‌ای (با نوای ملکوتی) و اعمال مشترک ماه رجب   -->
+  <!-- ===================================================================== -->
+  <section id="view-khalvat" class="sub-view hidden view-enter flex-grow px-4 sm:px-6 lg:px-8 pt-6 pb-14">
+    <div class="max-w-5xl mx-auto space-y-6">
+
+      <!-- یادداشت سلوکی مرتبط در ابتدای این بخش -->
+      <article class="notebook-paper rounded-3xl p-5 sm:p-7 pr-8 sm:pr-11">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span class="px-3 py-0.5 rounded-full bg-serene-50 border border-serene-100 text-serene-600 text-[11px] font-bold">
+            نکته سلوکی آغازین این بخش • خلوت و آرامش در سفر
+          </span>
+          <span class="text-[11px] font-bold text-gold-500">میرزا جواد آقا ملکی تبریزی (ره) • کتاب المراقبات</span>
+        </div>
+        <h3 class="text-lg sm:text-xl font-extrabold text-plum-900 mb-2">
+          سرعت کارهای روزمره‌تو یکم بیار پایین!
+        </h3>
+        <div class="space-y-2 text-xs sm:text-sm text-plum-900/90 leading-7 text-justify">
+          <p>
+            نذار این <span class="hl-pink font-bold">روزهای نورانی</span> پیش رو هم بیاد و بره و تو هنوز وسطِ همون دویدن‌های همیشگی و شلوغیِ کارها گم باشی و آخرشم بگی: «وقت نشد»!
+          </p>
+          <p>
+            <span class="hl-gold font-bold">میرزا جواد آقای ملکی تبریزی</span> توصیه می‌کردن که توی این سه‌ماهِ تاپِ <span class="underline-red-sketch font-bold">رجب، شعبان و رمضان</span>، حتی اهلِ علم هم از حجم درس و مطالعه‌شون کم کنن تا <span class="hl-lavender font-bold">به خلوت و عبادت مشغول باشن</span>؛ پس حتی در میانه سفر و برنامه‌های آموزشی، روزی شده <span class="hl-pink font-bold">یه ربع</span> از همه‌ی شلوغی‌ها فاصله بگیر و پناه ببر به خلوت با خدا و استغفارهای ویژه‌ی این ماه!
+          </p>
+        </div>
+      </article>
+
+      <!-- تایمر ۱۵ دقیقه خلوت با نوای ملایم و ملکوتی + دل‌نوشته شخصی -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 glass-card rounded-3xl p-6 flex flex-col items-center justify-between text-center space-y-4">
+          <div class="space-y-1">
+            <span class="px-3 py-1 rounded-full bg-blossom-100 text-blossom-600 text-xs font-bold">ترمز دنیاتو بکش</span>
+            <h3 class="text-lg font-extrabold text-plum-900">تایمر ۱۵ دقیقه خلوت با خدا</h3>
+          </div>
+
+          <div class="w-44 h-44 rounded-full bg-gradient-to-b from-cream-100 to-blossom-50 border-4 border-gold-300 shadow-inner flex flex-col items-center justify-center">
+            <span id="solitude-timer-display" class="text-4xl font-black text-plum-900 tabular-nums">۱۵:۰۰</span>
+            <span id="solitude-status-text" class="text-[11px] text-serene-600 font-bold mt-1">آماده برای خلوت دل</span>
+          </div>
+
+          <!-- کنترل نوای ملایم و ملکوتی اختصاصی هنگام خلوت -->
+          <div class="w-full bg-cream-100 border border-gold-200 rounded-2xl p-3 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-right">
+              <div id="ambient-pulse-dot" class="w-2.5 h-2.5 rounded-full bg-gold-400"></div>
+              <div>
+                <div class="text-xs font-extrabold text-plum-900">نوای ملایم و ملکوتی خلوت</div>
+                <div id="ambient-status-label" class="text-[10px] text-plum-800/70">آوای آرامش‌بخش برای مناجات</div>
+              </div>
+            </div>
+            <button onclick="toggleHeavenlyMusic()" id="ambient-music-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-serene-500 hover:bg-serene-600 text-white text-xs font-bold transition shadow-xs">
+              <svg id="ambient-play-icon" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3"/>
+              </svg>
+              <svg id="ambient-pause-icon" class="hidden w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="6" y="4" width="4" height="16"/>
+                <rect x="14" y="4" width="4" height="16"/>
+              </svg>
+              <span id="ambient-btn-text">پخش نوا</span>
+            </button>
+          </div>
+
+          <div class="w-full space-y-2.5">
+            <div class="flex justify-center gap-2">
+              <button onclick="setSolitudeMinutes(5)" class="px-3 py-1.5 rounded-lg bg-white border border-gold-200 text-xs font-bold hover:bg-blossom-50">۵ دقیقه</button>
+              <button onclick="setSolitudeMinutes(15)" class="px-3 py-1.5 rounded-lg bg-blossom-100 border border-blossom-300 text-blossom-700 text-xs font-bold">۱۵ دقیقه</button>
+              <button onclick="setSolitudeMinutes(30)" class="px-3 py-1.5 rounded-lg bg-white border border-gold-200 text-xs font-bold hover:bg-blossom-50">۳۰ دقیقه</button>
+            </div>
+            <div class="flex justify-center gap-2">
+              <button onclick="toggleSolitudeTimer()" id="solitude-start-btn" class="px-5 py-2.5 rounded-xl bg-blossom-500 hover:bg-blossom-600 text-white text-xs font-bold shadow-xs transition">
+                شروع خلوت
+              </button>
+              <button onclick="resetSolitudeTimer()" class="px-4 py-2.5 rounded-xl bg-white hover:bg-cream-100 text-plum-800 border border-gold-200 text-xs font-bold transition">
+                بازنشانی
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- دفترچه دل‌نوشته و مناجات شخصی -->
+        <div class="lg:col-span-7 glass-card rounded-3xl p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="px-3 py-1 rounded-full bg-serene-50 text-serene-600 text-xs font-bold">خلوت‌گاه اختصاصی شما</span>
+            <h3 class="text-lg font-extrabold text-plum-900">مناجات و عهدنامه من با خدا در این سفر معنوی</h3>
+            <p class="text-xs text-plum-800/75">
+              حاجت‌ها، قول‌های عاشقانه و حرف‌های دلت با خدا را در شب‌های روشن ایام البیض اینجا بنویس:
+            </p>
+            <textarea id="heart-journal-input" rows="6" placeholder="خدایا در این قرق‌گاهِ نورانی و در میانه این سفر معنوی از تو می‌خواهم که..." class="w-full rounded-2xl bg-cream-100 border border-gold-300 p-3.5 text-xs sm:text-sm text-plum-900 focus:outline-none focus:ring-2 focus:ring-blossom-400 leading-relaxed"></textarea>
+          </div>
+          <div class="flex justify-end">
+            <button onclick="saveHeartJournal()" class="px-5 py-2.5 rounded-xl bg-serene-500 hover:bg-serene-600 text-white text-xs font-bold shadow-xs transition">
+              ثبت در دفترچه دلم
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- اعمال مشترک مفاتیح الجنان: دعای یا من ارجوه + پیگیر نماز شب‌های ماه رجب -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="glass-card rounded-3xl p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-3 py-1 rounded-full bg-gold-100 text-gold-500 text-xs font-bold">مفاتیح الجنان • تعقیب نمازهای یومیه</span>
+            <button onclick="copyText('يَا مَنْ أَرْجُوهُ لِكُلِّ خَيْرٍ، وَ آمَنُ سَخَطَهُ عِنْدَ كُلِّ شَرٍّ، يَا مَنْ يُعْطِي الْكَثِيرَ بِالْقَلِيلِ، يَا مَنْ يُعْطِي مَنْ سَأَلَهُ، يَا مَنْ يُعْطِي مَنْ لَمْ يَسْأَلْهُ وَ مَنْ لَمْ يَعْرِفْهُ تَحَنُّناً مِنْهُ وَ رَحْمَةً، أَعْطِنِي بِمَسْأَلَتِي إِيَّاكَ جَمِيعَ خَيْرِ الدُّنْيَا وَ جَمِيعَ خَيْرِ الْآخِرَةِ، وَ اصْرِفْ عَنِّي بِمَسْأَلَتِي إِيَّاكَ جَمِيعَ شَرِّ الدُّنْيَا وَ شَرِّ الْآخِرَةِ، فَإِنَّهُ غَيْرُ مَنْقُوصٍ مَا أَعْطَيْتَ، وَ زِدْنِي مِنْ فَضْلِكَ يَا كَرِيمُ.')" class="text-xs font-bold text-blossom-600 hover:underline">
+              کپی متن کامل دعا
+            </button>
+          </div>
+          <h3 class="text-lg font-extrabold text-plum-900">دعای «یَا مَنْ أَرْجُوهُ لِكُلِّ خَیْرٍ»</h3>
+          <p class="arabic-verse text-base sm:text-lg text-plum-900 bg-cream-100 p-4 rounded-2xl border border-gold-200 text-justify">
+            «يَا مَنْ أَرْجُوهُ لِكُلِّ خَيْرٍ، وَ آمَنُ سَخَطَهُ عِنْدَ كُلِّ شَرٍّ، يَا مَنْ يُعْطِي الْكَثِيرَ بِالْقَلِيلِ، يَا مَنْ يُعْطِي مَنْ سَأَلَهُ، يَا مَنْ يُعْطِي مَنْ لَمْ يَسْأَلْهُ وَ مَنْ لَمْ يَعْرِفْهُ تَحَنُّناً مِنْهُ وَ رَحْمَةً، أَعْطِنِي بِمَسْأَلَتِي إِيَّاكَ جَمِيعَ خَيْرِ الدُّنْيَا وَ جَمِيعَ خَيْرِ الْآخِرَةِ، وَ اصْرِفْ عَنِّي بِمَسْأَلَتِي إِيَّاكَ جَمِيعَ شَرِّ الدُّنْيَا وَ شَرِّ الْآخِرَةِ، فَإِنَّهُ غَيْرُ مَنْقُوصٍ مَا أَعْطَيْتَ، وَ زِدْنِي مِنْ فَضْلِكَ يَا كَرِيمُ.»
+          </p>
+          <p class="text-xs text-plum-800/80 leading-relaxed">
+            <strong>ترجمه:</strong> ای کسی که برای هر خیری به او امید دارم و از خشمش هنگام هر شری ایمنی می‌جویم؛ ای کسی که در برابر عمل اندک، پاداش بسیار می‌دهی؛ ای کسی که به هر کس از تو بخواهد عطا می‌کنی و حتی به کسی که از تو نخواسته و تو را نشناخته از سرِ مهر و رحمت می‌بخشی؛ به درخواستِ من از خودت، همه خیر دنیا و آخرت را به من عطا کن و همه شر دنیا و آخرت را از من بگردان، که هر چه ببخشی کاستی ندارد، و از فضلت بر من بیفزا ای بخشنده بزرگوار.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-3xl p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-3 py-1 rounded-full bg-blossom-100 text-blossom-600 text-xs font-bold">مفاتیح الجنان • نماز شب‌های رجب</span>
+            <span id="nights-count-label" class="text-xs font-bold text-serene-600">۰ از ۳۰ شب</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-plum-900">پیگیر ۲ رکعت نماز شب‌های ماه رجب</h3>
+          <p class="text-xs text-plum-800/80 leading-relaxed">
+            در هر شب ماه رجب ۲ رکعت نماز (در هر رکعت ۱ حمد + ۱ سوره کافرون + ۳ سوره توحید) وارد شده است و پس از سلام دست‌ها را بلند کرده و می‌گویید: «لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَ لَهُ الْحَمْدُ، يُحْيِي وَ يُمِيتُ وَ هُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ وَ هُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ». شب‌های طلایی (۱۳، ۱۴ و ۱۵) ایام البیض هستند:
+          </p>
+          <div id="rajab-nights-grid" class="grid grid-cols-6 sm:grid-cols-10 gap-1.5 pt-1"></div>
+        </div>
+      </div>
+
+      <div class="pt-2 text-center">
+        <button onclick="goHome()" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-white hover:bg-blossom-50 text-plum-900 border border-gold-300 text-xs sm:text-sm font-bold shadow-xs transition">
+          <span>بازگشت به فهرست اصلی</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- نمای ۴ (انتهای فهرست): مشارطه صبح، مراقبه و محاسبه شبانه و نماز توبه -->
+  <!-- ===================================================================== -->
+  <section id="view-muraqabah" class="sub-view hidden view-enter flex-grow px-4 sm:px-6 lg:px-8 pt-6 pb-14">
+    <div class="max-w-5xl mx-auto space-y-6">
+
+      <!-- یادداشت سلوکی مرتبط در ابتدای این بخش (بازگشت و توبه در میانه راه) -->
+      <article class="notebook-paper rounded-3xl p-5 sm:p-7 pr-8 sm:pr-11">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span class="px-3 py-0.5 rounded-full bg-blossom-50 border border-blossom-200 text-blossom-600 text-[11px] font-bold">
+            نکته سلوکی آغازین این بخش • بازگشت در میانه راه
+          </span>
+          <span class="text-[11px] font-bold text-serene-600">دستورالعمل شبانه اهل سلوک</span>
+        </div>
+        <h3 class="text-lg sm:text-xl font-extrabold text-plum-900 mb-2">
+          در میانه راه و شب‌های ایام البیض، پرونده‌تو با «توبه‌ی واقعی» نورانی کن!
+        </h3>
+        <div class="space-y-2 text-xs sm:text-sm text-plum-900/90 leading-7 text-justify">
+          <p>
+            حتی اگر روزهای اول ماه گذشته، <span class="hl-lavender font-bold">ایام البیض و نیمه رجب اوج گشایش درهای رحمت است</span>؛ همین حالا در این سفر معنوی، با غسل، استغفار و نماز توبه‌ی یکشنبه‌های باقی‌مانده ماه، دلت را سبک و نو کن.
+          </p>
+          <p>
+            شاید اولش حس و حالت اون‌قدر عمیق نباشه که خودبه‌خود تغییر کنی؛ اشکالی نداره! می‌تونی به جبرانش <span class="hl-pink font-bold">هر شب محاسبه، معاتبه، معاقبه</span> داشته باشی! یعنی صبح با خودت قرار بذاری (مشارطه) و هر شب حساب‌کشی کنی، اگه کم گذاشتی به دلت تذکر بدی و یه کار نیک به عنوان جبران انجام بدی؛ اون‌وقته که می‌بینی همون حس‌وحالی که منتظرش بودی، کم‌کم سر و کلّه‌ش پیدا می‌شه!
+          </p>
+        </div>
+      </article>
+
+      <!-- بخش تعاملی ویژه: مشارطه صبح (نوشتن تصمیم‌های خوب امروز) و محاسبه شبانه (تیک زدن آن‌ها) -->
+      <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-5 border-2 border-blossom-200">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-blossom-100 pb-4">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-blossom-100 text-blossom-600 text-xs font-extrabold">دفترچه شخصی مشارطه و محاسبه</span>
+            <h2 class="text-xl sm:text-2xl font-black text-plum-900 mt-1.5">قرارهای خوبِ امروز من (مشارطه صبح و کارنامه شب)</h2>
+            <p class="text-xs sm:text-sm text-plum-800/80 mt-1">
+              اول صبح تصمیم‌های خوبی که می‌خواهی امروز در سفر انجام دهی را اینجا بنویس و اضافه کن، و آخر شب هر کدام را که انجام دادی تیک بزن:
+            </p>
+          </div>
+          <div class="self-start sm:self-center shrink-0 px-4 py-2 rounded-2xl bg-serene-50 border border-serene-100 text-serene-600 text-xs font-extrabold">
+            کارنامه امشب: <span id="custom-pledge-score">۰ از ۰</span>
+          </div>
+        </div>
+
+        <!-- فرم افزودن تصمیم خوب صبحگاهی -->
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <input
+            type="text"
+            id="new-pledge-input"
+            placeholder="مثلاً: امروز در سفر با روی خوش و صبوری با هم‌سفرها رفتار کنم..."
+            onkeydown="if(event.key==='Enter') addCustomPledge()"
+            class="flex-grow rounded-2xl bg-cream-100 border border-gold-300 px-4 py-3 text-xs sm:text-sm text-plum-900 focus:outline-none focus:ring-2 focus:ring-blossom-400"
+          />
+          <button onclick="addCustomPledge()" class="shrink-0 inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-2xl bg-blossom-500 hover:bg-blossom-600 text-white text-xs sm:text-sm font-bold shadow-xs transition active:scale-95">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+              <line x1="12" y1="5" x2="12" y2="19"/>
+              <line x1="5" y1="12" x2="19" y2="12"/>
+            </svg>
+            <span>ثبت قرار امروز</span>
+          </button>
+        </div>
+
+        <!-- پیشنهادهای آماده برای الهام گرفتن صبحگاهی -->
+        <div class="space-y-1.5">
+          <span class="text-[11px] font-bold text-plum-800/70 block">پیشنهادهای سریع (با زدن روی هر مورد به فهرست امروزت اضافه می‌شود):</span>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="quickAddPledge('حواسم به زبانم باشد و اصلاً غیبت نکنم')" class="px-3 py-1.5 rounded-xl bg-white hover:bg-blossom-50 border border-gold-200 text-plum-800 text-[11px] font-semibold transition">
+              + مراقبت از زبان و دوری از غیبت
+            </button>
+            <button onclick="quickAddPledge('نمازهای یومیه را در اول وقت بخوانم')" class="px-3 py-1.5 rounded-xl bg-white hover:bg-blossom-50 border border-gold-200 text-plum-800 text-[11px] font-semibold transition">
+              + نماز اول وقت
+            </button>
+            <button onclick="quickAddPledge('حداقل یک صفحه قرآن با توجه بخوانم')" class="px-3 py-1.5 rounded-xl bg-white hover:bg-blossom-50 border border-gold-200 text-plum-800 text-[11px] font-semibold transition">
+              + تلاوت یک صفحه قرآن
+            </button>
+            <button onclick="quickAddPledge('با مهربانی و لبخند به هم‌سفرهایم کمک کنم')" class="px-3 py-1.5 rounded-xl bg-white hover:bg-blossom-50 border border-gold-200 text-plum-800 text-[11px] font-semibold transition">
+              + مهربانی و خدمت به هم‌سفرها
+            </button>
+          </div>
+        </div>
+
+        <!-- لیست تعاملی قرارهای ثبت‌شده برای تیک زدن در پایان شب -->
+        <div id="custom-pledges-list" class="space-y-2.5 pt-1">
+          <!-- با جاوااسکریپت رندر می‌شود -->
+        </div>
+      </div>
+
+      <!-- توضیح ساده و بی‌اعراب ۵ منزل سلوکی علما -->
+      <div class="glass-card rounded-3xl p-6 sm:p-7 space-y-4">
+        <div>
+          <span class="px-3 py-1 rounded-full bg-gold-100 text-gold-500 text-xs font-bold">اصطلاح‌شناسی ساده و کاربردی</span>
+          <h3 class="text-lg sm:text-xl font-black text-plum-900 mt-1.5">«مشارطه، مراقبه، محاسبه، معاتبه و معاقبه» یعنی چه؟</h3>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+          <div class="rounded-2xl bg-blossom-50/80 border border-blossom-200 p-4 space-y-1.5">
+            <div class="text-xs font-black text-blossom-600">۱. مشارطه (اول صبح)</div>
+            <p class="text-xs text-plum-900/85 leading-relaxed">
+              <strong>شرط بستن با خود:</strong> صبح که بیدار می‌شوی با خودت قرار می‌گذاری که «امروز حواسم به نگاه، زبان و ورودی‌های قلبم باشد».
+            </p>
+          </div>
+          <div class="rounded-2xl bg-cream-100 border border-gold-200 p-4 space-y-1.5">
+            <div class="text-xs font-black text-gold-500">۲. مراقبه (طول روز)</div>
+            <p class="text-xs text-plum-900/85 leading-relaxed">
+              <strong>حواس‌جمعی در قرق‌گاه:</strong> در طول روز یادت می‌ماند که در محضر خدا هستی و سرِ قولی که صبح دادی می‌مانی.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-serene-50/80 border border-serene-100 p-4 space-y-1.5">
+            <div class="text-xs font-black text-serene-600">۳. محاسبه (آخر شب)</div>
+            <p class="text-xs text-plum-900/85 leading-relaxed">
+              <strong>حساب‌کشی شبانه:</strong> قبل از خواب ۵ دقیقه رفتار امروزت را مرور می‌کنی؛ کارهای خوب را شکر می‌گویی و کوتاهی‌ها را می‌بینی.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-blossom-50/80 border border-blossom-200 p-4 space-y-1.5">
+            <div class="text-xs font-black text-blossom-600">۴. معاتبه (گفت‌وگو با دل)</div>
+            <p class="text-xs text-plum-900/85 leading-relaxed">
+              <strong>تذکر صمیمانه به خود:</strong> اگر امروز کم گذاشتی، به خودت یادآوری می‌کنی که حیف است از برکات این روزها جا بمانی.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-cream-100 border border-gold-200 p-4 space-y-1.5">
+            <div class="text-xs font-black text-gold-500">۵. معاقبه (جبران شیرین)</div>
+            <p class="text-xs text-plum-900/85 leading-relaxed">
+              <strong>جریمه عبادی:</strong> برای جبران کوتاهی امروز، یک کار نیک (مثلاً ۱۰ استغفار رجبیه یا خواندن یک صفحه قرآن) انجام می‌دهی.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- راهنمای گام‌به‌گام نماز توبه ماه رجب (مستند به مفاتیح الجنان) -->
+      <div class="glass-card rounded-3xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="px-3 py-1 rounded-full bg-blossom-100 text-blossom-600 text-xs font-bold">مفاتیح الجنان • نماز توبه ماه رجب</span>
+          <span class="text-xs font-bold text-gold-500">۴ رکعت (دو نماز ۲ رکعتی)</span>
+        </div>
+        <h3 class="text-lg font-extrabold text-plum-900">دستورالعمل نماز توبه (مخصوص روزهای یکشنبه ماه رجب)</h3>
+        <p class="text-xs text-plum-800/80 leading-relaxed">
+          پیامبر اکرم (ص) فرمودند هر کس در یکی از یکشنبه‌های ماه رجب این نماز را بخواند، توبه‌اش پذیرفته می‌شود (در نیمه دوم ماه رجب نیز می‌توانید در روز یکشنبه این عمل پربرکت را انجام دهید):
+        </p>
+        <ol class="space-y-2 text-xs sm:text-sm text-plum-900/90 list-decimal list-inside leading-relaxed">
+          <li>در روز یکشنبه ماه رجب <strong>غسل</strong> کنید و وضو بگیرید.</li>
+          <li><strong>۴ رکعت نماز</strong> (دو نماز ۲ رکعتی) بخوانید؛ در هر رکعت بعد از <strong>سوره حمد</strong>، <strong>۳ مرتبه سوره توحید</strong> و <strong>۱ مرتبه سوره فلق</strong> و <strong>۱ مرتبه سوره ناس</strong> بخوانید.</li>
+          <li>پس از سلام نماز، <strong>۷۰ مرتبه استغفار</strong> کنید و سپس بگویید: <span class="arabic-verse font-bold text-plum-900">«لَا حَوْلَ وَ لَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ، يَا عَزِيزُ يَا غَفَّارُ اغْفِرْ لِي ذُنُوبِي وَ ذُنُوبَ جَمِيعِ الْمُؤْمِنِينَ وَ الْمُؤْمِنَاتِ فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ»</span>.</li>
+        </ol>
+
+        <!-- شمارنده ۷۰ استغفار بعد از نماز توبه -->
+        <div class="pt-3 border-t border-blossom-100 flex flex-wrap items-center justify-between gap-3 bg-cream-100 p-4 rounded-2xl">
+          <div>
+            <span class="text-[11px] text-plum-800/75 block">شمارنده ۷۰ استغفار نماز توبه:</span>
+            <span id="tawbah-counter-display" class="text-xl font-black text-blossom-600">۰ / ۷۰</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="resetMiniCounter('tawbah')" class="px-3.5 py-2 rounded-xl bg-white hover:bg-blossom-50 text-plum-800 text-xs font-bold border border-gold-200 transition">
+              صفر
+            </button>
+            <button onclick="incrementMiniCounter('tawbah', 70)" class="px-4 py-2 rounded-xl bg-blossom-500 hover:bg-blossom-600 text-white text-xs font-bold shadow-xs transition active:scale-95">
+              + استغفار
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-2 text-center">
+        <button onclick="goHome()" class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-white hover:bg-blossom-50 text-plum-900 border border-gold-300 text-xs sm:text-sm font-bold shadow-xs transition">
+          <span>بازگشت به فهرست اصلی</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- فوتر لطیف و معنوی -->
+  <footer class="border-t border-gold-200/70 bg-white/75 backdrop-blur-md py-5 px-4 text-center">
+    <div class="max-w-4xl mx-auto space-y-1">
+      <p class="text-xs sm:text-sm font-bold text-plum-900">
+        التماس دعا در شب‌های روشن ایام البیض و خلوت‌های عاشقانه این سفر معنوی
+      </p>
+      <p class="text-[11px] text-plum-800/65">
+        مستند به مفاتیح الجنان، المراقبات و ادب حضور
+      </p>
+    </div>
+  </footer>
+
+  <!-- اسکریپت کامل منطق تعاملی برنامه -->
+  <script>
+    // =========================================================================
+    // ۱. داده‌های نکات منتخب علما (جابجایی دستی + تغییر خودکار هنگام بازگشت به خانه)
+    // =========================================================================
+    const scholarSparksData = [
+      {
+        title: 'اینجا «قرق‌گاه» خداست؛ حواست به قدم‌هات باشه!',
+        text: '«این روزهایی که بهش رسیدیم، از جنس بقیه‌ی روزهای معمولی سال نیست؛ انگار وارد یه منطقه‌ی ویژه شدیم که آیت‌الله قاضی بهش می‌گفتن قرق‌گاه الهی! درست مثل وقتی که وارد حریم امن کعبه می‌شی و حواست به تک‌تک نگاه‌ها و حرف‌هات هست.»',
+        scholar: 'آیت‌الله سید علی قاضی (ره)'
+      },
+      {
+        title: 'حواست به ورودی‌های قلبت باشه؛ همه‌چیز «دوبرابر» حساب می‌شه!',
+        text: '«توی ماه رجب کوچک‌ترین بی‌ادبی سنگین‌تر حساب می‌شه و در مقابلش با هر قدم کوچیک روبه‌جلو، سرعت رسیدن به خدا و اوج گرفتن روحت هم چند برابر بقیه‌ی ساله! حواست باشه چیو راه می‌دی توی قلبت.»',
+        scholar: 'اسرار ماه‌های حرام و اهل معنا'
+      },
+      {
+        title: 'رجب، فصل بذرپاشی در زمین آماده دل است',
+        text: '«رجب ماه بذر افشاندن است، شعبان ماه آبیاریِ بذرها با اشک و صلوات، و رمضان ماه درو کردن محصول قرب الهی! اگر در رجب دانه استغفار و مهربانی نکاری، در رمضان خرمنی نخواهی داشت.»',
+        scholar: 'میرزا جواد آقا ملکی تبریزی (ره) • کتاب المراقبات'
+      },
+      {
+        title: 'کلید طلایی همه قفل‌ها: ترک گناه و مراقبه دائم',
+        text: '«لازم نیست دنبال ذکرهای عجیب و غریب باشید؛ همین که انسان تصمیم بگیرد گناه نکند و زبان و چشمش را کنترل کند، درهای رحمت در ماه رجب به رویش باز می‌شود.»',
+        scholar: 'آیت‌الله العظمی بهجت (ره) • در محضر بهجت'
+      },
+      {
+        title: 'ایام البیض؛ بشارت شست‌وشوی روح در شب‌های روشن',
+        text: '«سیزدهم تا پانزدهم رجب ایام البیض است؛ این سه روز را غنیمت بشمارید که بشارتِ آمرزش و شست‌وشوی روح در این سه شبانه‌روز نهفته است.»',
+        scholar: 'سید بن طاووس (ره) • کتاب اقبال الاعمال'
+      },
+      {
+        title: 'خلوت دل در میانه سفر و زندگی',
+        text: '«خلوت با خدا به معنای ترک تلاش و سفر نیست؛ بلکه در میانه حرکت و آموزش، دل را از هیاهو خالی کردن و به یاد محبوب سپردن است.»',
+        scholar: 'علامه سید محمدحسین طباطبایی (ره)'
+      }
+    ];
+
+    // =========================================================================
+    // ۲. داده‌های اختصاصی هر روز از ایام البیض (مستند به مفاتیح الجنان)
+    // =========================================================================
+    const ayyamDaysData = {
+      13: {
+        dayTitle: 'اعمال اختصاصی شب و روز سیزدهم رجب',
+        subtitle: 'اولین روز از ایام البیض • سالروز ولادت باسعادت امیرالمؤمنین (ع)',
+        nightPrayer: {
+          title: 'نماز شب سیزدهم رجب (۲ رکعت)',
+          desc: 'در شب سیزدهم رجب ۲ رکعت نماز بخوانید؛ در هر رکعت پس از سوره حمد، یک مرتبه سوره «یس»، یک مرتبه سوره «مُلک» و یک مرتبه سوره «توحید» قرائت می‌شود.',
+          source: 'مفاتیح الجنان • اعمال لیالی بیض (روایت امام صادق علیه‌السلام)'
+        },
+        checklist: [
+          { id: 'd13_1', text: 'خواندن ۲ رکعت نماز شب سیزدهم رجب (حمد + یس + مُلک + توحید)' },
+          { id: 'd13_2', text: 'نیت و روزه گرفتن روز سیزدهم رجب (اولین روز ایام البیض)' },
+          { id: 'd13_3', text: 'انجام غسل مستحبی روز سیزدهم رجب' },
+          { id: 'd13_4', text: 'زیارت حضرت امیرالمؤمنین (ع) به مناسبت سالروز ولادت باسعادت ایشان' },
+          { id: 'd13_5', text: 'زیارت امام حسین (علیه‌السلام) و تبریک عید به هم‌سفرها و خانواده' }
+        ],
+        hasUmmeDawood: false
+      },
+      14: {
+        dayTitle: 'اعمال اختصاصی شب و روز چهاردهم رجب',
+        subtitle: 'دومین روز از ایام البیض • روزه و خلوت سپید',
+        nightPrayer: {
+          title: 'نماز شب چهاردهم رجب (۴ رکعت)',
+          desc: 'در شب چهاردهم رجب ۴ رکعت نماز (به صورت دو نماز ۲ رکعتی) بخوانید؛ در هر رکعت همانند شب سیزدهم، پس از سوره حمد، سوره‌های «یس»، «مُلک» و «توحید» خوانده می‌شود.',
+          source: 'مفاتیح الجنان • اعمال لیالی بیض (روایت امام صادق علیه‌السلام)'
+        },
+        checklist: [
+          { id: 'd14_1', text: 'خواندن ۴ رکعت نماز شب چهاردهم رجب (دو نماز ۲ رکعتی با حمد، یس، مُلک و توحید)' },
+          { id: 'd14_2', text: 'نیت و روزه گرفتن روز چهاردهم رجب (دومین روز ایام البیض)' },
+          { id: 'd14_3', text: 'تلاوت قرآن کریم و قرائت دعای توبه یا مکارم الاخلاق صحیفه سجادیه' },
+          { id: 'd14_4', text: 'زیارت امام حسین (علیه‌السلام) و پرداخت صدقه در راه خدا' },
+          { id: 'd14_5', text: 'خلوت ۱۵ دقیقه‌ای و خواندن استغفارهای رجبیه' }
+        ],
+        hasUmmeDawood: false
+      },
+      15: {
+        dayTitle: 'اعمال اختصاصی شب و روز پانزدهم رجب (نیمه رجب)',
+        subtitle: 'سومین روز ایام البیض • پرفضیلت‌ترین روز ماه رجب و هنگامه اعمال ام داوود',
+        nightPrayer: {
+          title: 'نماز شب نیمه رجب (۶ رکعت)',
+          desc: 'در شب پانزدهم ۶ رکعت نماز (سه نماز ۲ رکعتی؛ در هر رکعت حمد + یس + مُلک + توحید) وارد شده است. همچنین احیا و شب‌زنده‌داری، غسل شب نیمه و زیارت امام حسین (ع) در این شب فضیلت بی‌شمار دارد.',
+          source: 'مفاتیح الجنان • اعمال شب و روز نیمه رجب'
+        },
+        checklist: [
+          { id: 'd15_1', text: 'غسل شب نیمه رجب و احیا و شب‌زنده‌داری شب پانزدهم' },
+          { id: 'd15_2', text: 'خواندن ۶ رکعت نماز شب پانزدهم (سه نماز ۲ رکعتی با حمد، یس، مُلک و توحید)' },
+          { id: 'd15_3', text: 'نیت و روزه گرفتن روز پانزدهم رجب (سومین روز ایام البیض) و غسل روز نیمه' },
+          { id: 'd15_4', text: 'زیارت مخصوص امام حسین (علیه‌السلام) در نیمه رجب (زیارت غفیله)' },
+          { id: 'd15_5', text: 'خواندن نماز سلمان فارسی (۱۰ رکعت: پنج نماز ۲ رکعتی؛ در هر رکعت حمد + ۳ توحید + ۳ کافرون)' },
+          { id: 'd15_6', text: 'انجام اعمال و دعای شریف «ام داوود» هنگام زوال خورشید (ظهر شرعی ۱۵ رجب)' }
+        ],
+        hasUmmeDawood: true
+      }
+    };
+
+    const ummeDawoodGuideSteps = [
+      'روزه گرفتن سه روز کامل ایام البیض (سیزدهم، چهاردهم و پانزدهم رجب).',
+      'انجام غسل مستحبی نزدیک ظهر روز پانزدهم رجب با نیت پاک و خالص.',
+      'خواندن نماز ظهر و عصر در اول وقت و سپس ۸ رکعت نماز (چهار نماز ۲ رکعتی) با سوره‌های سفارش‌شده.',
+      'تلاوت سوره‌های منتخب قرآن کریم (حمد، اخلاص، فلق، ناس، آیه‌الکرسی، انعام، کهف، یس، الرحمن، مُلک و...).',
+      'قرائت دعای شریف «ام داوود» رو به قبله و عرضه حاجات قلبی به درگاه خداوند متعال.'
+    ];
+
+    // =========================================================================
+    // ۳. داده‌های ذکرها و استغفارهای رجبیه (با اعراب ۱۰۰٪ دقیق مفاتیح الجنان)
+    // =========================================================================
+    const rajabDhikrs = [
+      {
+        id: 0,
+        dropdownLabel: '۱. استغفار رجبیه اول — هر روز صبح ۷۰ و شب ۷۰ مرتبه',
+        frequencyBadge: 'هر روز • صبح ۷۰ و شب ۷۰ مرتبه',
+        arabic: 'أَسْتَغْفِرُ اللَّهَ وَ أَتُوبُ إِلَيْهِ',
+        meaning: 'آمرزش می‌طلبم از خداوند و به سوی او بازمی‌گردم. (طبق مفاتیح الجنان، هر روز صبح ۷۰ بار و شب ۷۰ بار گفته شود و پس از آن دست‌ها را بلند کرده و بگویید: «اللَّهُمَّ اغْفِرْ لِي وَ تُبْ عَلَيَّ»)',
+        target: 70
+      },
+      {
+        id: 1,
+        dropdownLabel: '۲. تسبیح روزانه ماه رجب — هر روز ۱۰۰ مرتبه',
+        frequencyBadge: 'هر روز • ۱۰۰ مرتبه (جایگزین یا همراه روزه)',
+        arabic: 'سُبْحَانَ الْإِلَهِ الْجَلِيلِ، سُبْحَانَ مَنْ لَا يَنْبَغِي التَّسْبِيحُ إِلَّا لَهُ، سُبْحَانَ الْأَعَزِّ الْأَكْرَمِ، سُبْحَانَ مَنْ لَبِسَ الْعِزَّ وَ هُوَ لَهُ أَهْلٌ',
+        meaning: 'منزّه است خدای بزرگ، منزّه است آن‌که تسبیح جز برای او سزاوار نیست، منزّه است خدای عزیزتر و گرامی‌تر، منزّه است آن‌که جامه عزّت در پوشید که تنها او برای آن جامه شایسته است. (روزی ۱۰۰ مرتبه در ماه رجب)',
+        target: 100
+      },
+      {
+        id: 2,
+        dropdownLabel: '۳. استغفار رجبیه دوم — ۱۰۰ مرتبه و ختم به صدقه',
+        frequencyBadge: 'هر روز یا کل ماه • ۱۰۰ مرتبه',
+        arabic: 'أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَهَ إِلَّا هُوَ وَحْدَهُ لَا شَرِيكَ لَهُ وَ أَتُوبُ إِلَيْهِ',
+        meaning: 'از خدایی که معبودی جز او نیست و یگانه و بی‌شریک است آمرزش می‌طلبم و به سوی او بازمی‌گردم. (طبق مفاتیح الجنان، ۱۰۰ مرتبه خوانده شود و به صدقه ختم گردد)',
+        target: 100
+      },
+      {
+        id: 3,
+        dropdownLabel: '۴. ذکر تهلیل (لَا إِلَهَ إِلَّا اللَّهُ) — ۱۰۰۰ مرتبه در کل ماه',
+        frequencyBadge: 'در کل ماه رجب • ۱۰۰۰ مرتبه (دور ۱۰۰تایی)',
+        arabic: 'لَا إِلَهَ إِلَّا اللَّهُ',
+        meaning: 'هیچ معبودی جز خدای یکتا نیست. (طبق مفاتیح الجنان، هر کس در طول ماه رجب ۱۰۰۰ مرتبه بگوید، خداوند صدهزار حسنه برایش می‌نویسد و صد شهر در بهشت برایش بنا می‌کند)',
+        target: 100
+      },
+      {
+        id: 4,
+        dropdownLabel: '۵. قرائت سوره مبارکه توحید — ۱۰۰ یا ۱۰۰۰ مرتبه در ماه',
+        frequencyBadge: 'در کل ماه رجب • ۱۰۰ یا ۱۰۰۰ مرتبه',
+        arabic: 'بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ۝ قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَ لَمْ يُولَدْ ۝ وَ لَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ',
+        meaning: 'طبق مفاتیح الجنان و اقبال الاعمال، خواندن سوره توحید در طول ماه رجب (حداقل ۱۰۰ مرتبه یا ۱۰۰۰ مرتبه در کل ماه) ثوابی عظیم دارد.',
+        target: 100
+      },
+      {
+        id: 5,
+        dropdownLabel: '۶. استغفار رجبیه سوم (ذَا الْجَلَالِ وَ الْإِكْرَامِ) — بسیار گفتن در ماه',
+        frequencyBadge: 'بسیار گفتن در طول ماه رجب • دور ۷۰تایی',
+        arabic: 'أَسْتَغْفِرُ اللَّهَ ذَا الْجَلَالِ وَ الْإِكْرَامِ مِنْ جَمِيعِ الذُّنُوبِ وَ الْآثَامِ',
+        meaning: 'از خدای صاحب جلال و بزرگواری، از تمامی گناهان و خطاها آمرزش می‌طلبم. (طبق مفاتیح الجنان، بسیار گفتن این ذکر در ماه رجب موجب آمرزش است)',
+        target: 70
+      }
+    ];
+
+    const sectionTitlesMap = {
+      ayyam: 'اعمال ویژه ایام البیض (۱۳ تا ۱۵ رجب)',
+      tasbih: 'تسبیح‌شمار و استغفارهای رجبیه',
+      khalvat: 'خلوت‌گاه ۱۵ دقیقه‌ای و اعمال مشترک',
+      muraqabah: 'مشارطه صبح، مراقبه و محاسبه شبانه'
+    };
+
+    // =========================================================================
+    // ۴. وضعیت برنامه (State)
+    // =========================================================================
+    let state = {
+      currentView: 'home',
+      homeSparkIndex: 0,
+      selectedAyyamDay: 13,
+      ayyamChecklistDone: JSON.parse(localStorage.getItem('rajab_ayyam_checks') || '[]'),
+      activeDhikrId: 0,
+      tasbihCount: parseInt(localStorage.getItem('rajab_tasbih_count') || '0', 10),
+      tasbihTarget: 70,
+      totalDailyDhikr: parseInt(localStorage.getItem('rajab_total_dhikr') || '0', 10),
+      soundEnabled: true,
+      tawbahCount: parseInt(localStorage.getItem('rajab_tawbah_count') || '0', 10),
+      completedNights: JSON.parse(localStorage.getItem('rajab_nights') || '[]'),
+      customPledges: JSON.parse(localStorage.getItem('rajab_custom_pledges') || '[]'),
+      heartJournal: localStorage.getItem('rajab_heart_journal') || '',
+      solitudeSeconds: 15 * 60,
+      solitudeInterval: null,
+      solitudeRunning: false,
+      heavenlyMusicPlaying: false
+    };
+
+    // =========================================================================
+    // ۵. ناوبری بین فهرست اصلی (خانه) و هر بخش اختصاصی
+    // =========================================================================
+    function openSection(sectionId) {
+      state.currentView = sectionId;
+
+      document.getElementById('view-home').classList.add('hidden');
+      document.querySelectorAll('.sub-view').forEach(v => {
+        v.classList.add('hidden');
+        v.classList.remove('view-enter');
+      });
+
+      const target = document.getElementById(`view-${sectionId}`);
+      if (target) {
+        target.classList.remove('hidden');
+        void target.offsetWidth;
+        target.classList.add('view-enter');
+      }
+
+      const topbar = document.getElementById('subpage-topbar');
+      topbar.classList.remove('hidden');
+      document.getElementById('topbar-section-title').textContent = sectionTitlesMap[sectionId] || '';
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goHome() {
+      state.currentView = 'home';
+
+      // تغییر خودکار نکته منتخب علما هنگام بازگشت به خانه
+      nextHomeSpark();
+
+      document.querySelectorAll('.sub-view').forEach(v => v.classList.add('hidden'));
+      document.getElementById('subpage-topbar').classList.add('hidden');
+
+      const home = document.getElementById('view-home');
+      home.classList.remove('hidden');
+      void home.offsetWidth;
+      home.classList.add('view-enter');
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // ۶. ابزارهای صوتی (آوای تسبیح + نوای ملایم و ملکوتی خلوت ۱۵ دقیقه‌ای)
+    // =========================================================================
+    let audioCtx = null;
+    let ambientNodes = [];
+    let ambientBellTimer = null;
+
+    function getAudioContext() {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playChimeSound(isCompletion = false) {
+      if (!state.soundEnabled) return;
+      try {
+        const ctx = getAudioContext();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(isCompletion ? 880 : 620, ctx.currentTime);
+        if (isCompletion) {
+          osc.frequency.exponentialRampToValueAtTime(1174.66, ctx.currentTime + 0.18);
+        }
+        gain.gain.setValueAtTime(0.08, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + (isCompletion ? 0.58 : 0.15));
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + (isCompletion ? 0.6 : 0.16));
+      } catch (e) {}
+    }
+
+    // سنتز نوای ملایم، گرم و ملکوتی برای خلوت ۱۵ دقیقه‌ای
+    function startHeavenlyMusic() {
+      if (state.heavenlyMusicPlaying) return;
+      try {
+        const ctx = getAudioContext();
+        const masterGain = ctx.createGain();
+        masterGain.gain.setValueAtTime(0.001, ctx.currentTime);
+        masterGain.gain.exponentialRampToValueAtTime(0.14, ctx.currentTime + 2.5);
+        masterGain.connect(ctx.destination);
+
+        // آکورد آرامش‌بخش و ملکوتی (Re - La - Mi - Fa#)
+        const padFrequencies = [146.83, 220.00, 293.66, 329.63, 440.00];
+        const createdOscs = [];
+
+        padFrequencies.forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          const oscGain = ctx.createGain();
+          const lfo = ctx.createOscillator();
+          const lfoGain = ctx.createGain();
+
+          osc.type = idx % 2 === 0 ? 'sine' : 'triangle';
+          osc.frequency.setValueAtTime(freq, ctx.currentTime);
+
+          // تنفس ملایم در شدت صدا
+          lfo.type = 'sine';
+          lfo.frequency.setValueAtTime(0.08 + idx * 0.02, ctx.currentTime);
+          lfoGain.gain.setValueAtTime(0.03, ctx.currentTime);
+
+          oscGain.gain.setValueAtTime(0.09 / (idx + 1), ctx.currentTime);
+
+          lfo.connect(lfoGain);
+          lfoGain.connect(oscGain.gain);
+          osc.connect(oscGain);
+          oscGain.connect(masterGain);
+
+          osc.start();
+          lfo.start();
+          createdOscs.push(osc, lfo);
+        });
+
+        // زنگوله‌های لطیف و آسمانی در فواصل آرام
+        const bellNotes = [587.33, 659.25, 739.99, 880.00, 987.77];
+        const triggerSoftBell = () => {
+          if (!state.heavenlyMusicPlaying) return;
+          try {
+            const note = bellNotes[Math.floor(Math.random() * bellNotes.length)];
+            const bellOsc = ctx.createOscillator();
+            const bellGain = ctx.createGain();
+            bellOsc.type = 'sine';
+            bellOsc.frequency.setValueAtTime(note, ctx.currentTime);
+
+            bellGain.gain.setValueAtTime(0.0001, ctx.currentTime);
+            bellGain.gain.exponentialRampToValueAtTime(0.032, ctx.currentTime + 0.4);
+            bellGain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 4.2);
+
+            bellOsc.connect(bellGain);
+            bellGain.connect(ctx.destination);
+            bellOsc.start();
+            bellOsc.stop(ctx.currentTime + 4.3);
+          } catch (e) {}
+        };
+
+        triggerSoftBell();
+        ambientBellTimer = setInterval(triggerSoftBell, 4800);
+        ambientNodes = { masterGain, createdOscs };
+        state.heavenlyMusicPlaying = true;
+        updateAmbientMusicUI();
+      } catch (e) {}
+    }
+
+    function stopHeavenlyMusic() {
+      if (!state.heavenlyMusicPlaying) return;
+      try {
+        clearInterval(ambientBellTimer);
+        if (ambientNodes && ambientNodes.createdOscs) {
+          ambientNodes.createdOscs.forEach(o => {
+            try { o.stop(); } catch (e) {}
+          });
+        }
+      } catch (e) {}
+      ambientNodes = [];
+      state.heavenlyMusicPlaying = false;
+      updateAmbientMusicUI();
+    }
+
+    function toggleHeavenlyMusic() {
+      if (state.heavenlyMusicPlaying) {
+        stopHeavenlyMusic();
+      } else {
+        startHeavenlyMusic();
+        showToast('نوای ملایم و ملکوتی خلوت پخش شد', 'serene');
+      }
+    }
+
+    function updateAmbientMusicUI() {
+      const btn = document.getElementById('ambient-music-btn');
+      const playIcon = document.getElementById('ambient-play-icon');
+      const pauseIcon = document.getElementById('ambient-pause-icon');
+      const text = document.getElementById('ambient-btn-text');
+      const dot = document.getElementById('ambient-pulse-dot');
+      const label = document.getElementById('ambient-status-label');
+
+      if (state.heavenlyMusicPlaying) {
+        btn.classList.remove('bg-serene-500', 'hover:bg-serene-600');
+        btn.classList.add('bg-blossom-500', 'hover:bg-blossom-600');
+        playIcon.classList.add('hidden');
+        pauseIcon.classList.remove('hidden');
+        text.textContent = 'توقف نوا';
+        dot.classList.add('animate-ping', 'bg-blossom-500');
+        label.textContent = 'در حال پخش نوای ملکوتی...';
+      } else {
+        btn.classList.remove('bg-blossom-500', 'hover:bg-blossom-600');
+        btn.classList.add('bg-serene-500', 'hover:bg-serene-600');
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+        text.textContent = 'پخش نوا';
+        dot.classList.remove('animate-ping', 'bg-blossom-500');
+        label.textContent = 'آوای آرامش‌بخش برای مناجات';
+      }
+    }
+
+    // =========================================================================
+    // ۷. اعلان‌های ظریف (بدون alert) و کپی کلیپ‌بورد
+    // =========================================================================
+    function showToast(message, type = 'rose') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      const colors = type === 'serene'
+        ? 'bg-serene-600 text-white border-serene-100'
+        : 'bg-plum-900 text-cream-50 border-gold-300';
+
+      toast.className = `${colors} border px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2.5 transition-all duration-300 transform translate-y-2 opacity-0 pointer-events-auto`;
+      toast.innerHTML = `
+        <svg class="w-4 h-4 text-gold-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/>
+        </svg>
+        <span>${message}</span>
+      `;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => toast.remove(), 300);
+      }, 3000);
+    }
+
+    function copyText(text) {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast('متن با موفقیت کپی شد');
+      } catch (err) {
+        showToast('امکان کپی خودکار فراهم نشد');
+      }
+    }
+
+    function toPersianDigits(num) {
+      const persianDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      return String(num).replace(/\d/g, d => persianDigits[d]);
+    }
+
+    // =========================================================================
+    // ۸. نکات منتخب علما در بالای صفحه خانه (دستی + تغییر خودکار در بازگشت)
+    // =========================================================================
+    function nextHomeSpark() {
+      state.homeSparkIndex = (state.homeSparkIndex + 1) % scholarSparksData.length;
+      renderHomeSpark();
+    }
+
+    function renderHomeSpark() {
+      const item = scholarSparksData[state.homeSparkIndex];
+      document.getElementById('home-spark-counter').textContent = `${toPersianDigits(state.homeSparkIndex + 1)} از ${toPersianDigits(scholarSparksData.length)}`;
+      document.getElementById('home-spark-title').textContent = item.title;
+      document.getElementById('home-spark-text').textContent = item.text;
+      document.getElementById('home-spark-author').textContent = `— ${item.scholar}`;
+    }
+
+    // =========================================================================
+    // ۹. بخش ایام البیض (چک‌لیست اختصاصی برای هر روز ۱۳، ۱۴ و ۱۵ رجب)
+    // =========================================================================
+    function selectAyyamDay(day) {
+      state.selectedAyyamDay = day;
+
+      document.querySelectorAll('.ayyam-day-btn').forEach(btn => {
+        const isCurrent = parseInt(btn.getAttribute('data-day'), 10) === day;
+        if (isCurrent) {
+          btn.className = 'ayyam-day-btn p-3.5 sm:p-4 rounded-2xl bg-blossom-500 text-white shadow-md transition text-center';
+          btn.querySelectorAll('div').forEach(d => d.classList.remove('text-blossom-500', 'text-gold-500', 'text-plum-800/70'));
+        } else {
+          btn.className = 'ayyam-day-btn p-3.5 sm:p-4 rounded-2xl glass-card hover:bg-blossom-50 text-plum-900 transition text-center';
+        }
+      });
+
+      renderAyyamDayContent();
+    }
+
+    function renderAyyamDayContent() {
+      const day = state.selectedAyyamDay;
+      const data = ayyamDaysData[day];
+      const completedCount = data.checklist.filter(item => state.ayyamChecklistDone.includes(item.id)).length;
+
+      let html = `
+        <div class="glass-card rounded-3xl p-6 space-y-3 border-r-4 border-r-gold-400">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="px-3 py-1 rounded-full bg-gold-100 text-gold-500 text-xs font-extrabold">
+              نماز مخصوص شب ${toPersianDigits(day)} رجب
+            </span>
+            <span class="text-[11px] font-bold text-serene-600">${data.nightPrayer.source}</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-plum-900">${data.nightPrayer.title}</h3>
+          <p class="text-xs sm:text-sm text-plum-900/90 leading-relaxed bg-cream-100 p-4 rounded-2xl border border-gold-200">
+            ${data.nightPrayer.desc}
+          </p>
+        </div>
+
+        <div class="glass-card rounded-3xl p-6 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-blossom-100">
+            <div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-plum-900">${data.dayTitle}</h3>
+              <p class="text-xs text-plum-800/75 mt-0.5">${data.subtitle}</p>
+            </div>
+            <span class="self-start sm:self-center px-3.5 py-1.5 rounded-full bg-serene-50 text-serene-600 text-xs font-bold">
+              ${toPersianDigits(completedCount)} از ${toPersianDigits(data.checklist.length)} عمل انجام شده
+            </span>
+          </div>
+
+          <div class="space-y-2.5">
+            ${data.checklist.map(item => {
+              const checked = state.ayyamChecklistDone.includes(item.id);
+              return `
+                <button onclick="toggleAyyamCheckItem('${item.id}')" class="w-full flex items-center gap-3 p-3.5 rounded-2xl border text-right transition ${
+                  checked
+                    ? 'bg-serene-50 border-serene-500 text-serene-600'
+                    : 'bg-white/95 hover:bg-blossom-50 border-gold-200 text-plum-900'
+                }">
+                  <div class="w-6 h-6 rounded-lg flex items-center justify-center shrink-0 border ${
+                    checked ? 'bg-serene-500 border-serene-500 text-white' : 'border-blossom-300 bg-white'
+                  }">
+                    ${checked ? `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>` : ''}
+                  </div>
+                  <span class="text-xs sm:text-sm font-semibold ${checked ? 'line-through opacity-80' : ''}">${item.text}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+
+      if (data.hasUmmeDawood) {
+        html += `
+          <div class="glass-card rounded-3xl p-6 space-y-3 border-2 border-gold-300 bg-gradient-to-br from-cream-100 to-blossom-50/60">
+            <div class="flex items-center gap-2.5">
+              <div class="w-10 h-10 rounded-xl bg-gold-100 text-gold-500 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="rgba(201,160,87,0.25)"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="text-base sm:text-lg font-extrabold text-plum-900">راهنمای گام‌به‌گام اعمال «ام داوود» (مخصوص ظهر ۱۵ رجب)</h4>
+                <p class="text-xs text-plum-800/75">این عمل مجرب فقط در روز نیمه رجب پس از سه روز روزه انجام می‌شود:</p>
+              </div>
+            </div>
+            <ol class="space-y-2 text-xs sm:text-sm text-plum-900/90 list-decimal list-inside bg-white/90 p-4 rounded-2xl border border-gold-200 leading-relaxed">
+              ${ummeDawoodGuideSteps.map(step => `<li>${step}</li>`).join('')}
+            </ol>
+          </div>
+        `;
+      }
+
+      document.getElementById('ayyam-dynamic-container').innerHTML = html;
+    }
+
+    function toggleAyyamCheckItem(id) {
+      if (state.ayyamChecklistDone.includes(id)) {
+        state.ayyamChecklistDone = state.ayyamChecklistDone.filter(x => x !== id);
+      } else {
+        state.ayyamChecklistDone.push(id);
+        playChimeSound(true);
+        showToast('تقبل الله! این عمل در کارنامه روزانه شما ثبت شد', 'serene');
+      }
+      try {
+        localStorage.setItem('rajab_ayyam_checks', JSON.stringify(state.ayyamChecklistDone));
+      } catch (e) {}
+      renderAyyamDayContent();
+    }
+
+    // =========================================================================
+    // ۱۰. بخش تسبیح و ذکرهای رجبیه (فهرست کشویی انتخاب ذکر)
+    // =========================================================================
+    function renderDhikrDropdown() {
+      const dropdown = document.getElementById('dhikr-dropdown');
+      dropdown.innerHTML = rajabDhikrs.map(d => `
+        <option value="${d.id}" ${d.id === state.activeDhikrId ? 'selected' : ''}>
+          ${d.dropdownLabel}
+        </option>
+      `).join('');
+    }
+
+    function selectDhikrPreset(id) {
+      state.activeDhikrId = id;
+      const preset = rajabDhikrs.find(d => d.id === id) || rajabDhikrs[0];
+      state.tasbihTarget = preset.target;
+      state.tasbihCount = 0;
+
+      document.getElementById('active-dhikr-badge').textContent = preset.frequencyBadge;
+      document.getElementById('active-dhikr-arabic').textContent = preset.arabic;
+      document.getElementById('active-dhikr-meaning').textContent = preset.meaning;
+
+      updateTasbihUI();
+    }
+
+    function incrementTasbih() {
+      state.tasbihCount += 1;
+      state.totalDailyDhikr += 1;
+
+      const isGoal = state.tasbihCount === state.tasbihTarget;
+      playChimeSound(isGoal);
+
+      if (navigator.vibrate) {
+        navigator.vibrate(isGoal ? [40, 40, 60] : 16);
+      }
+
+      if (isGoal) {
+        showToast(`ماشاءالله! یک دور کامل (${toPersianDigits(state.tasbihTarget)} ذکر) به پایان رسید`, 'serene');
+      }
+
+      try {
+        localStorage.setItem('rajab_tasbih_count', String(state.tasbihCount));
+        localStorage.setItem('rajab_total_dhikr', String(state.totalDailyDhikr));
+      } catch (e) {}
+
+      updateTasbihUI();
+    }
+
+    function resetTasbih() {
+      state.tasbihCount = 0;
+      try {
+        localStorage.setItem('rajab_tasbih_count', '0');
+      } catch (e) {}
+      updateTasbihUI();
+      showToast('شمارنده تسبیح صفر شد');
+    }
+
+    function updateTasbihUI() {
+      document.getElementById('tasbih-count').textContent = toPersianDigits(state.tasbihCount);
+      document.getElementById('tasbih-target-text').textContent = `هدف: ${toPersianDigits(state.tasbihTarget)}`;
+      document.getElementById('total-daily-dhikr').textContent = toPersianDigits(state.totalDailyDhikr);
+
+      const circle = document.getElementById('tasbih-progress-circle');
+      const circumference = 603.18;
+      const ratio = Math.min(state.tasbihCount / state.tasbihTarget, 1);
+      circle.style.strokeDashoffset = circumference - ratio * circumference;
+    }
+
+    function toggleSound() {
+      state.soundEnabled = !state.soundEnabled;
+      document.getElementById('sound-icon-on').classList.toggle('hidden', !state.soundEnabled);
+      document.getElementById('sound-icon-off').classList.toggle('hidden', state.soundEnabled);
+      document.getElementById('sound-label').textContent = state.soundEnabled ? 'آوای تسبیح روشن' : 'آوای تسبیح بی‌صدا';
+    }
+
+    // =========================================================================
+    // ۱۱. بخش مشارطه صبح و محاسبه شبانه شخصی + نماز توبه + خلوت ۱۵ دقیقه‌ای
+    // =========================================================================
+    function addCustomPledge() {
+      const input = document.getElementById('new-pledge-input');
+      const text = input.value.trim();
+      if (!text) {
+        showToast('لطفاً ابتدا تصمیم یا کار خوب امروزتان را بنویسید');
+        return;
+      }
+      state.customPledges.push({
+        id: 'p_' + Date.now(),
+        text: text,
+        done: false
+      });
+      input.value = '';
+      saveCustomPledges();
+      renderCustomPledges();
+      showToast('قرار امروز شما در فهرست مشارکت ثبت شد', 'serene');
+    }
+
+    function quickAddPledge(text) {
+      if (state.customPledges.some(p => p.text === text)) {
+        showToast('این مورد قبلاً در فهرست امروز شما ثبت شده است');
+        return;
+      }
+      state.customPledges.push({
+        id: 'p_' + Date.now(),
+        text: text,
+        done: false
+      });
+      saveCustomPledges();
+      renderCustomPledges();
+      showToast('به فهرست قرارهای امروز اضافه شد', 'serene');
+    }
+
+    function toggleCustomPledge(id) {
+      state.customPledges = state.customPledges.map(p => {
+        if (p.id === id) {
+          const nextState = !p.done;
+          if (nextState) {
+            playChimeSound(true);
+            showToast('آفرین! انجام این عهد در کارنامه امشب ثبت شد', 'serene');
+          }
+          return { ...p, done: nextState };
+        }
+        return p;
+      });
+      saveCustomPledges();
+      renderCustomPledges();
+    }
+
+    function deleteCustomPledge(id) {
+      state.customPledges = state.customPledges.filter(p => p.id !== id);
+      saveCustomPledges();
+      renderCustomPledges();
+    }
+
+    function saveCustomPledges() {
+      try {
+        localStorage.setItem('rajab_custom_pledges', JSON.stringify(state.customPledges));
+      } catch (e) {}
+    }
+
+    function renderCustomPledges() {
+      const container = document.getElementById('custom-pledges-list');
+      const doneCount = state.customPledges.filter(p => p.done).length;
+      document.getElementById('custom-pledge-score').textContent = `${toPersianDigits(doneCount)} از ${toPersianDigits(state.customPledges.length)}`;
+
+      if (state.customPledges.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-6 px-4 rounded-2xl bg-cream-100/80 border border-dashed border-gold-300 text-xs text-plum-800/75">
+            هنوز برای امروز قراری ننوشته‌اید. از کادر بالا تصمیم‌های خوب امروزتان را بنویسید تا شب آن‌ها را تیک بزنید.
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = state.customPledges.map(item => `
+        <div class="flex items-center justify-between gap-2 p-3.5 rounded-2xl border transition ${
+          item.done ? 'bg-serene-50 border-serene-500 text-serene-600' : 'bg-white/95 border-gold-200 text-plum-900'
+        }">
+          <button onclick="toggleCustomPledge('${item.id}')" class="flex-grow flex items-center gap-3 text-right">
+            <div class="w-6 h-6 rounded-lg flex items-center justify-center shrink-0 border ${
+              item.done ? 'bg-serene-500 border-serene-500 text-white' : 'border-blossom-300 bg-white'
+            }">
+              ${item.done ? `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>` : ''}
+            </div>
+            <span class="text-xs sm:text-sm font-semibold ${item.done ? 'line-through opacity-80' : ''}">${item.text}</span>
+          </button>
+
+          <button onclick="deleteCustomPledge('${item.id}')" title="حذف مورد" class="p-1.5 rounded-lg text-plum-800/45 hover:text-blossom-600 hover:bg-blossom-50 transition shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="3 6 5 6 21 6"/>
+              <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>
+            </svg>
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function updateTawbahDisplay() {
+      document.getElementById('tawbah-counter-display').textContent = `${toPersianDigits(state.tawbahCount)} / ۷۰`;
+    }
+
+    function incrementMiniCounter(type, max) {
+      if (type === 'tawbah') {
+        state.tawbahCount += 1;
+        playChimeSound(state.tawbahCount === max);
+        if (state.tawbahCount === max) {
+          showToast('تقبل الله! ۷۰ مرتبه استغفار نماز توبه کامل شد', 'serene');
+        }
+        try {
+          localStorage.setItem('rajab_tawbah_count', String(state.tawbahCount));
+        } catch (e) {}
+        updateTawbahDisplay();
+      }
+    }
+
+    function resetMiniCounter(type) {
+      if (type === 'tawbah') {
+        state.tawbahCount = 0;
+        try {
+          localStorage.setItem('rajab_tawbah_count', '0');
+        } catch (e) {}
+        updateTawbahDisplay();
+        showToast('شمارنده نماز توبه صفر شد');
+      }
+    }
+
+    function formatSeconds(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${toPersianDigits(String(m).padStart(2, '0'))}:${toPersianDigits(String(s).padStart(2, '0'))}`;
+    }
+
+    function setSolitudeMinutes(mins) {
+      clearInterval(state.solitudeInterval);
+      state.solitudeRunning = false;
+      state.solitudeSeconds = mins * 60;
+      document.getElementById('solitude-timer-display').textContent = formatSeconds(state.solitudeSeconds);
+      document.getElementById('solitude-start-btn').textContent = 'شروع خلوت';
+      document.getElementById('solitude-status-text').textContent = 'آماده برای خلوت دل';
+    }
+
+    function toggleSolitudeTimer() {
+      const btn = document.getElementById('solitude-start-btn');
+      const status = document.getElementById('solitude-status-text');
+
+      if (state.solitudeRunning) {
+        clearInterval(state.solitudeInterval);
+        state.solitudeRunning = false;
+        btn.textContent = 'ادامه خلوت';
+        status.textContent = 'توقف موقت';
+      } else {
+        state.solitudeRunning = true;
+        btn.textContent = 'توقف';
+        status.textContent = 'در حریم امن الهی... نفس عمیق بکشید';
+
+        // شروع خودکار نوای ملایم و ملکوتی هنگام آغاز خلوت
+        if (!state.heavenlyMusicPlaying) {
+          startHeavenlyMusic();
+        }
+
+        state.solitudeInterval = setInterval(() => {
+          if (state.solitudeSeconds > 0) {
+            state.solitudeSeconds -= 1;
+            document.getElementById('solitude-timer-display').textContent = formatSeconds(state.solitudeSeconds);
+          } else {
+            clearInterval(state.solitudeInterval);
+            state.solitudeRunning = false;
+            btn.textContent = 'شروع خلوت';
+            status.textContent = 'خلوت عاشقانه به پایان رسید';
+            stopHeavenlyMusic();
+            playChimeSound(true);
+            showToast('تقبل الله! زمان خلوت شما با خدا به پایان رسید', 'serene');
+          }
+        }, 1000);
+      }
+    }
+
+    function resetSolitudeTimer() {
+      setSolitudeMinutes(15);
+      stopHeavenlyMusic();
+    }
+
+    function saveHeartJournal() {
+      const val = document.getElementById('heart-journal-input').value;
+      state.heartJournal = val;
+      try {
+        localStorage.setItem('rajab_heart_journal', val);
+      } catch (e) {}
+      showToast('دل‌نوشته شما با امنیت در مرورگر ثبت شد', 'serene');
+    }
+
+    function renderRajabNightsGrid() {
+      const grid = document.getElementById('rajab-nights-grid');
+      document.getElementById('nights-count-label').textContent = `${toPersianDigits(state.completedNights.length)} از ۳۰ شب`;
+
+      let html = '';
+      for (let i = 1; i <= 30; i++) {
+        const done = state.completedNights.includes(i);
+        const isBiyd = (i === 13 || i === 14 || i === 15);
+        html += `
+          <button onclick="toggleRajabNight(${i})" class="h-9 rounded-xl text-xs font-bold border transition flex items-center justify-center ${
+            done
+              ? 'bg-serene-500 text-white border-serene-600 shadow-xs'
+              : isBiyd
+                ? 'bg-gold-100 text-gold-500 border-gold-300 hover:bg-gold-200'
+                : 'bg-white text-plum-800 border-blossom-200 hover:bg-blossom-50'
+          }" title="شب ${i} رجب">
+            ${toPersianDigits(i)}
+          </button>
+        `;
+      }
+      grid.innerHTML = html;
+    }
+
+    function toggleRajabNight(night) {
+      if (state.completedNights.includes(night)) {
+        state.completedNights = state.completedNights.filter(n => n !== night);
+      } else {
+        state.completedNights.push(night);
+        playChimeSound(true);
+        showToast(`نماز شب ${toPersianDigits(night)} رجب ثبت شد`, 'serene');
+      }
+      try {
+        localStorage.setItem('rajab_nights', JSON.stringify(state.completedNights));
+      } catch (e) {}
+      renderRajabNightsGrid();
+    }
+
+    // =========================================================================
+    // ۱۲. مقداردهی اولیه هنگام بارگذاری صفحه
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      renderHomeSpark();
+      selectAyyamDay(13);
+      renderDhikrDropdown();
+      updateTasbihUI();
+      renderCustomPledges();
+      updateTawbahDisplay();
+      renderRajabNightsGrid();
+      document.getElementById('heart-journal-input').value = state.heartJournal;
+    });
+  </script>
+</body>
+</html>
